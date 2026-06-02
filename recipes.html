@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>המתכונים שלי</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-right">
+            <span class="logo">🍳 המתכונים שלי</span>
+        </div>
+        
+        <div class="nav-center">
+            <div class="search-wrapper">
+                <input type="text" id="search-input" placeholder="חפש מתכון טעים...">
+                <span class="search-icon">🔍</span>
+            </div>
+        </div>
+
+        <div class="nav-left">
+            <button id="add-recipe-btn" class="nav-btn add-btn">➕ הוסף מתכון</button>
+            <button onclick="window.location.href='settings.html'" class="nav-btn">⚙️ הגדרות</button>
+            <button onclick="logout()" class="nav-btn logout-btn">🚪 יציאה</button>
+        </div>
+    </nav>
+
+    <div id="recipes-list"></div>
+
+    <div id="recipe-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()" style="cursor:pointer; float:left; font-size:24px;">&times;</span>
+            <h2>הוספת מתכון חדש</h2>
+            <input type="text" id="recipe-name" placeholder="שם המתכון" style="width:100%; margin-bottom:10px; padding:10px;">
+            <textarea id="recipe-ingredients" placeholder="מצרכים (כל מצרך בשורה חדשה)"></textarea>
+            <textarea id="recipe-instructions" placeholder="הוראות הכנה (כל שלב בשורה חדשה)"></textarea>
+            <button class="nav-btn add-btn" onclick="saveNewRecipe()" style="width:100%;">💾 שמור מתכון</button>
+        </div>
+    </div>
+
+    <script src="recipes.js"></script>
+</body>
+</html>

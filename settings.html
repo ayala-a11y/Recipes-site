@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הגדרות</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container" id="settings-page">
+    <h2>הגדרות אישיות</h2>
+    
+    <div class="setting-item">
+        <label>זמן המתנה בין שורות (בשניות):</label>
+        <input type="number" id="delay-input" min="1" max="10">
+    </div>
+
+    <div class="setting-item">
+        <label>ערכת נושא:</label>
+        <select id="theme-select">
+            <option value="light">בהיר</option>
+            <option value="dark">כהה</option>
+        </select>
+    </div>
+
+<button type="button" onclick="saveSettings()" class="btn-primary">שמור הגדרות</button>
+ <button onclick="location.href='recipes.html'" class="btn-secondary">חזרה למתכונים</button>
+</div>
+
+<script src="settings.js"></script> 
+</body>
+</html>

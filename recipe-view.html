@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>צפייה במתכון</title>
+    <link rel="stylesheet" href="recipe-view.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="recipe-title">טוען מתכון...</h1>
+        
+        <div class="section">
+            <h3>🛒 מצרכים:</h3>
+            <div id="recipe-ingredients" style="white-space: pre-line;"></div>
+        </div>
+
+        <div class="section">
+            <h3>🍳 אופן ההכנה:</h3>
+            <div id="recipe-instructions" style="white-space: pre-line;"></div>
+        </div>
+
+        <div class="controls">
+            <button class="btn-start" onclick="startReading()">▶️ התחל הקראה</button>
+            <button class="btn-stop" onclick="stopReading()">⏹️ עצור</button>
+            <button class="btn-back" onclick="goBack()">🔙 חזרה למתכונים</button>
+        </div>
+    </div>
+
+    <script src="recipe-view.js"></script>
+</body>
+</html>
